@@ -1,0 +1,19 @@
+{
+  "name": "swynex-design-data-model",
+  "version": "1.0.0",
+  "description": "This project is part of Task 1 of the SWYNEX MERN Stack Development Internship.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mongoose": "^9.13.2"
+  }
+}
