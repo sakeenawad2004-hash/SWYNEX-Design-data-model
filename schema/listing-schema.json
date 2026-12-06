@@ -1,0 +1,34 @@
+
+{
+  "bsonType": "object",
+  "required": [
+    "listing_id",
+    "provider",
+    "category",
+    "price",
+    "status"
+  ],
+  "properties": {
+    "listing_id": {
+      "bsonType": "string",
+      "minLength": 1,
+      "description": "Unique listing identifier"
+    },
+    "provider": {
+      "bsonType": "string",
+      "minLength": 1
+    },
+    "category": {
+      "bsonType": "string",
+      "minLength": 1
+    },
+    "price": {
+      "bsonType": ["int", "long", "double", "decimal"],
+      "minimum": 0
+    },
+    "status": {
+      "bsonType": "string",
+      "enum": ["open", "pending", "closed"]
+    }
+  }
+}
